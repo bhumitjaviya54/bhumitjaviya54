@@ -3,7 +3,7 @@
 </div> -->
 
 <h1 align="left">Hello 👋, I'm Bhumit</h1>
-<h3 align="left">React Developer</h3>
+<h3 align="left">Full-Stack Developer | MERN Stack | Generative AI | React.js</h3>
 
 - 👨‍💻 All of work and journey are available at [bhumitjaviya.vercel.app](https://bhumitjaviya.vercel.app/)
 
