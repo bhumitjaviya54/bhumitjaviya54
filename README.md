@@ -5,7 +5,7 @@
 <h1 align="left">Hello 👋, I'm Bhumit</h1>
 <h3 align="left">Full-Stack Developer | MERN Stack | Generative AI | React.js</h3>
 
-- 👨‍💻 All of work and journey are available at [bhumitjaviya.vercel.app](https://bhumitjaviya.vercel.app/)
+- 👨‍💻 Explore my projects and development journey on my [portfolio](https://bhumitjaviya.vercel.app/)
 
 - 📫 How to reach me [**javiyabhumit54@gmail.com**](mailto:javiyabhumit54@gmail.com)
 
