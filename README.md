@@ -1,37 +1,25 @@
-<!-- <div align="center">
-  <img height="600" src="https://images.anandtech.com/doci/17429/WWDC22_Carousel_678x452.jpg"  />
-</div> -->
+# Hi, I'm Bhumit Javiya
 
-<h1 align="left">Hello 👋, I'm Bhumit</h1>
-<h3 align="left">Full-Stack Developer | MERN Stack | Generative AI | React.js</h3>
+I'm a **full-stack developer** based in Ahmedabad, India. I use the **MERN stack** to build web apps for students and teachers.
 
-- 👨‍💻 Explore my projects and development journey on my [portfolio](https://bhumitjaviya.vercel.app/)
+[Portfolio](https://bhumitjaviya.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/bhumit-javiya-768245240/) · [Email](mailto:javiyabhumit54@gmail.com) · [X](https://x.com/bhumit_javiya) · [Telegram](https://t.me/Bhumit_Javiya30)
 
-- 📫 How to reach me [**javiyabhumit54@gmail.com**](mailto:javiyabhumit54@gmail.com)
+## Selected projects
 
-<h3 align="left">Connect with me:</h3>
-<div align="left">
-  <a href="mailto:javiyabhumit54@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo">
-</a>
-<a href="https://x.com/bhumit_javiya" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=X&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitter logo">
-</a>
-<a href="https://www.linkedin.com/in/bhumit-javiya-768245240/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo">
-</a>
-<a href="https://t.me/Bhumit_Javiya30" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="telegram logo">
-</a>
-</div>
+### LearnAI
 
-<h3 align="left">Languages and Tools:</h3>
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" width="52" alt="javascript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" width="52" alt="typescript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" width="52" alt="react logo"  />
-  <img src="https://media.graphassets.com/VKHHNvEETYqZRkqgjybc" height="40" width="40" alt="nextjs logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" width="52" alt="nodejs logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" width="52" alt="mongodb logo"  />
-     
-</div>
+I built LearnAI so students can turn PDFs into practice quizzes and check AI answers against their notes. Each citation links back to the PDF, and the API checks that the page number matches a passage sent to Google Gemini.
+
+[Open LearnAI](https://learnai-studiora.vercel.app/) · [Source code](https://github.com/bhumitjaviya54/LearnAI-0.1.8) · [How citation checks work](https://github.com/bhumitjaviya54/LearnAI-0.1.8/blob/8c134f50e245cd647259ee47f823b569542a1184/backend/services/gemini.js#L103-L119)
+
+### ProjectDesk
+
+Students submit proposals, share progress reports, and get feedback on final-year projects. I added integration tests for supervisor changes. They check that the new supervisor gains access to project files and the previous one loses it.
+
+[Open ProjectDesk](https://projectdesk-college.vercel.app/) · [Source code](https://github.com/bhumitjaviya54/ProjectDesk-v.3.3.2) · [File access tests](https://github.com/bhumitjaviya54/ProjectDesk-v.3.3.2/blob/0630e6bac761c11057dfb9c45379ba9347f71308/server/tests/system.test.js#L149-L152)
+
+## Tech stack
+
+**Frontend** · JavaScript, TypeScript, React, Next.js, Tailwind CSS<br>
+**Backend** · Node.js, Express, MongoDB, Socket.IO<br>
+**Testing** · Node.js test runner, Supertest, Playwright
