@@ -1,6 +1,6 @@
 # Hi, I'm Bhumit Javiya 👋
 
-I'm a **full-stack developer** based in Ahmedabad, India. I build web apps for students and teachers with the **MERN stack** and **generative AI**.
+I'm a **full-stack developer** based in Ahmedabad, India. I build web apps for students and teachers with the **MERN stack** and **Generative AI**.
 
 - 🔭 **Currently working on** · **WalletWise**, an expense tracker that combines matching email and SMS alerts into one transaction.
 - 🌱 **Currently learning** · How to rank PDF passages for retrieval-augmented generation (RAG).
