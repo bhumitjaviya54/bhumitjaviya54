@@ -2,7 +2,7 @@
 
 I'm a **full-stack developer** based in Ahmedabad, India. I build web apps for students and teachers with the **MERN stack** and **generative AI**.
 
-- 🔭 **Currently working on** · [**LearnAI**](https://github.com/bhumitjaviya54/LearnAI-0.1.8), a study assistant that links answers to source pages in a PDF.
+- 🔭 **Currently working on** · **WalletWise**, an expense tracker that combines matching email and SMS alerts into one transaction.
 - 🌱 **Currently learning** · How to rank PDF passages for retrieval-augmented generation (RAG).
 - 💬 **Ask me about** · React, Node.js, REST APIs, MongoDB, and the Gemini API.
 - 📫 **Reach me at** · [**javiyabhumit54@gmail.com**](mailto:javiyabhumit54@gmail.com) | [**LinkedIn**](https://www.linkedin.com/in/bhumit-javiya-768245240/) | [**Portfolio**](https://bhumitjaviya.vercel.app/) | [X](https://x.com/bhumit_javiya)
